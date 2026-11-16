@@ -1,0 +1,80 @@
+/* ============================================
+   EVENTAURA — Page Header (Refonte Éditoriale)
+   ============================================ */
+
+.page-header {
+  position: relative;
+  background-color: var(--color-bg);
+  padding: calc(var(--navbar-height) + var(--sp-2xl)) 0 var(--sp-2xl);
+  border-bottom: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.page-header-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 90% 20%, rgba(184, 149, 96, 0.05) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.page-header-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+}
+
+.page-header-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-sm);
+  margin-bottom: var(--sp-md);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.page-header-breadcrumb a {
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color var(--transition-fast);
+}
+
+.page-header-breadcrumb a:hover {
+  color: var(--color-accent-hover);
+}
+
+.breadcrumb-separator {
+  color: var(--color-accent);
+}
+
+.breadcrumb-current {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.page-header-title {
+  font-family: var(--font-heading);
+  font-size: var(--fs-4xl);
+  font-weight: 500;
+  color: var(--color-text);
+  margin-bottom: var(--sp-sm);
+  line-height: 1.2;
+}
+
+.page-header-subtitle {
+  font-family: var(--font-primary);
+  font-size: var(--fs-md);
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    padding: calc(var(--navbar-height) + var(--sp-lg)) 0 var(--sp-xl);
+  }
+
+  .page-header-title {
+    font-size: var(--fs-3xl);
+  }
+}

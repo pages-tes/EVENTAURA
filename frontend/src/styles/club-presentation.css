@@ -1,0 +1,303 @@
+/* ============================================
+   EVENTAURA — Présentation du Club (Asymétrique & Éditoriale)
+   ============================================ */
+
+.club-presentation {
+  background-color: #FFFFFF;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  padding: 6rem 0;
+  position: relative;
+}
+
+.presentation-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 4.5rem;
+  align-items: center;
+}
+
+/* ============================================
+   Colonne Gauche : Image & Sceau
+   ============================================ */
+.presentation-media-col {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.presentation-photo-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(23, 23, 23, 0.08);
+  border: 1px solid var(--color-border);
+  height: 480px;
+}
+
+.presentation-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.presentation-photo-card:hover .presentation-photo {
+  transform: scale(1.02);
+}
+
+.presentation-floating-stamp {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: #171717;
+  color: #FAF9F6;
+  border: 1px solid var(--color-accent);
+  border-radius: 12px;
+  padding: 8px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.stamp-sigle {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.14em;
+  color: var(--color-accent);
+}
+
+.stamp-text {
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(250, 249, 246, 0.7);
+}
+
+.presentation-quote-box {
+  margin-top: -30px;
+  margin-left: 24px;
+  margin-right: -10px;
+  position: relative;
+  z-index: 2;
+  background: #FAF9F6;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 1.5rem 1.75rem;
+  box-shadow: 0 12px 30px rgba(23, 23, 23, 0.06);
+}
+
+.quote-accent-mark {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  color: var(--color-accent);
+  line-height: 1;
+  display: block;
+  margin-bottom: -10px;
+}
+
+.quote-text {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--color-text);
+  line-height: 1.45;
+  margin: 0 0 10px 0;
+}
+
+.quote-author-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.76rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.quote-dot {
+  color: var(--color-accent);
+}
+
+/* ============================================
+   Colonne Droite : Contenu Éditorial
+   ============================================ */
+.presentation-editorial-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.editorial-kicker-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 1rem;
+}
+
+.editorial-kicker {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--color-accent);
+  text-transform: uppercase;
+}
+
+.editorial-kicker-line {
+  flex: 1;
+  max-width: 60px;
+  height: 1px;
+  background-color: var(--color-accent);
+}
+
+.presentation-headline {
+  font-family: var(--font-heading);
+  font-size: 2.35rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--color-text);
+  margin: 0 0 1.25rem 0;
+  letter-spacing: -0.01em;
+}
+
+.presentation-lead-text {
+  font-family: var(--font-primary);
+  font-size: 1.06rem;
+  color: #333333;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.presentation-lead-text strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.presentation-desc {
+  font-family: var(--font-primary);
+  font-size: 0.94rem;
+  color: #666666;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+/* Grille des 4 Piliers */
+.presentation-pillars-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 2.25rem;
+}
+
+.pillar-item {
+  background-color: #FAF9F6;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  transition: all 0.2s ease;
+}
+
+.pillar-item:hover {
+  border-color: var(--color-accent);
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(184, 149, 96, 0.12);
+  transform: translateY(-2px);
+}
+
+.pillar-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.pillar-index {
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.pillar-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.pillar-detail {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  margin: 0;
+  line-height: 1.35;
+}
+
+/* Bouton Découvrir */
+.presentation-cta-wrap {
+  display: flex;
+}
+
+.presentation-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text);
+  text-decoration: none;
+  padding-bottom: 4px;
+  border-bottom: 2px solid var(--color-accent);
+  transition: all 0.2s ease;
+}
+
+.presentation-link-arrow {
+  color: var(--color-accent);
+  transition: transform 0.2s ease;
+}
+
+.presentation-link-btn:hover {
+  color: var(--color-accent);
+}
+
+.presentation-link-btn:hover .presentation-link-arrow {
+  transform: translateX(5px);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .club-presentation {
+    padding: 4.5rem 0;
+  }
+
+  .presentation-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .presentation-photo-card {
+    height: 380px;
+  }
+
+  .presentation-quote-box {
+    margin-top: -20px;
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .presentation-headline {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .presentation-pillars-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .presentation-headline {
+    font-size: 1.7rem;
+  }
+}

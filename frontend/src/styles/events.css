@@ -1,0 +1,170 @@
+/* ============================================
+   EVENTAURA — Events Page Styles (Refonte)
+   ============================================ */
+
+.events-page {
+  background-color: var(--color-bg);
+  min-height: 100vh;
+}
+
+/* Feedback Alert */
+.events-feedback-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  border-radius: var(--radius-md);
+  margin-bottom: var(--sp-2xl);
+  font-size: 0.92rem;
+  animation: fadeIn 0.3s ease;
+}
+
+.events-feedback-banner.success {
+  background-color: rgba(39, 174, 96, 0.1);
+  border: 1px solid rgba(39, 174, 96, 0.3);
+  color: #1e7e34;
+}
+
+.events-feedback-banner.error {
+  background-color: rgba(220, 53, 69, 0.1);
+  border: 1px solid rgba(220, 53, 69, 0.3);
+  color: #a71d2a;
+}
+
+/* Membership Notice Banner */
+.events-membership-banner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 24px;
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--sp-3xl);
+  box-shadow: var(--shadow-xs);
+  transition: all var(--transition-base);
+}
+
+.events-membership-banner.pending {
+  background-color: #FFFDF9;
+  border: 1px solid rgba(184, 149, 96, 0.4);
+  border-left: 5px solid var(--color-accent);
+}
+
+.events-membership-banner.rejected {
+  background-color: #FFF8F8;
+  border: 1px solid rgba(220, 53, 69, 0.3);
+  border-left: 5px solid #dc3545;
+}
+
+.events-membership-banner.approved {
+  background-color: #F8FAF7;
+  border: 1px solid rgba(39, 174, 96, 0.35);
+  border-left: 5px solid #27ae60;
+}
+
+.events-membership-banner .banner-icon {
+  font-size: 1.8rem;
+  flex-shrink: 0;
+}
+
+.events-membership-banner .banner-text {
+  flex-grow: 1;
+}
+
+.events-membership-banner .banner-text strong {
+  display: block;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.events-membership-banner .banner-text p {
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Domain Filter Buttons */
+.events-filter-bar {
+  display: flex;
+  justify-content: center;
+  gap: var(--sp-xs);
+  flex-wrap: wrap;
+  margin-bottom: var(--sp-3xl);
+}
+
+.filter-btn {
+  background-color: var(--color-surface);
+  color: var(--color-text-muted);
+  padding: 8px 20px;
+  border-radius: var(--radius-full);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1px solid var(--color-border);
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.filter-btn:hover {
+  background-color: var(--color-surface-hover);
+  color: var(--color-text);
+  border-color: var(--color-border-dark);
+}
+
+.filter-btn.active {
+  background-color: var(--color-text);
+  color: #FFFFFF;
+  border-color: var(--color-text);
+  box-shadow: var(--shadow-xs);
+}
+
+/* Event List Grid */
+.events-grid-full {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--sp-2xl);
+}
+
+/* Upcoming Banner - Blanc raffiné avec micro-bordure */
+.events-upcoming-banner {
+  margin-top: var(--sp-4xl);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--sp-3xl);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.banner-content {
+  position: relative;
+  z-index: 1;
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.banner-content h3 {
+  font-family: var(--font-heading);
+  color: var(--color-text);
+  font-size: var(--fs-2xl);
+  font-weight: 500;
+  margin-bottom: var(--sp-md);
+}
+
+.banner-content p {
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  font-size: 0.94rem;
+  margin-bottom: var(--sp-xl);
+}
+
+@media (max-width: 900px) {
+  .events-grid-full {
+    grid-template-columns: 1fr;
+  }
+}

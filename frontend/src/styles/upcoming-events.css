@@ -1,0 +1,106 @@
+/* ============================================
+   EVENTAURA — Upcoming Events Section (Home)
+   Design Épuré & Lumineux
+   ============================================ */
+
+.upcoming-section {
+  background-color: var(--color-bg);
+  border-top: 1px solid var(--color-border);
+  padding: var(--sp-4xl) 0;
+  position: relative;
+}
+
+.upcoming-content {
+  position: relative;
+  z-index: 1;
+}
+
+.upcoming-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--sp-3xl);
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-base);
+}
+
+.upcoming-card:hover {
+  border-color: var(--color-accent-border);
+  box-shadow: var(--shadow-md);
+}
+
+.upcoming-icon {
+  font-size: 2.5rem;
+  margin-bottom: var(--sp-lg);
+  display: inline-block;
+}
+
+.upcoming-title {
+  font-family: var(--font-heading);
+  font-size: var(--fs-2xl);
+  font-weight: 500;
+  color: var(--color-text);
+  margin-bottom: var(--sp-md);
+}
+
+.upcoming-text {
+  font-family: var(--font-primary);
+  font-size: var(--fs-base);
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  margin-bottom: var(--sp-2xl);
+}
+
+.upcoming-features {
+  display: flex;
+  justify-content: center;
+  gap: var(--sp-2xl);
+  margin-bottom: var(--sp-2xl);
+  flex-wrap: wrap;
+}
+
+.upcoming-feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-xs);
+}
+
+.upcoming-feature-icon {
+  width: 52px;
+  height: 52px;
+  background: var(--color-surface-subtle);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  transition: all var(--transition-fast);
+}
+
+.upcoming-feature:hover .upcoming-feature-icon {
+  border-color: var(--color-accent);
+  background-color: var(--color-accent-subtle);
+}
+
+.upcoming-feature-text {
+  font-size: var(--fs-xs);
+  color: var(--color-text);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .upcoming-card {
+    padding: var(--sp-xl);
+  }
+
+  .upcoming-features {
+    gap: var(--sp-lg);
+  }
+}

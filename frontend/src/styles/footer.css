@@ -1,0 +1,351 @@
+/* ==========================================================================
+   EVENTAURA — Footer Styles (Refonte Éditoriale Institutionnelle)
+   Couleurs : Ivory #FAF9F6, White #FFFFFF, Charcoal #171717, Gold #B89560
+   Typographie : Playfair Display & Inter
+   ========================================================================== */
+
+.footer-editorial {
+  background-color: #FFFFFF;
+  border-top: 1px solid var(--color-border);
+  position: relative;
+  color: var(--color-text-muted);
+}
+
+.footer-top-accent {
+  height: 3px;
+  background: linear-gradient(90deg, transparent 0%, var(--color-accent) 50%, transparent 100%);
+  width: 100%;
+}
+
+.footer-main {
+  padding: 5rem 0 3.5rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1.1fr 1.3fr 1.4fr;
+  gap: var(--sp-4xl);
+}
+
+/* Col 1 : Brand */
+.footer-col-brand {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  margin-bottom: var(--sp-md);
+}
+
+.brand-monogram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-text);
+  color: #FFFFFF;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+  border: 1px solid rgba(184, 149, 96, 0.4);
+}
+
+.brand-name {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--color-text);
+  letter-spacing: 0.08em;
+}
+
+.brand-gold {
+  color: var(--color-accent);
+  font-weight: 400;
+}
+
+.footer-slogan {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 0.94rem;
+  color: var(--color-accent-hover);
+  line-height: 1.6;
+  margin-bottom: var(--sp-lg);
+  padding-left: 12px;
+  border-left: 2px solid var(--color-accent);
+}
+
+.footer-affiliation-box {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: var(--sp-md);
+}
+
+.affiliation-label {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-light);
+  font-weight: 700;
+}
+
+.affiliation-school {
+  font-size: 0.86rem;
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.affiliation-univ {
+  font-size: 0.76rem;
+  color: var(--color-text-muted);
+}
+
+.footer-mandate-badge span {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  background-color: rgba(184, 149, 96, 0.08);
+  color: var(--color-accent);
+  border: 1px solid rgba(184, 149, 96, 0.25);
+  letter-spacing: 0.04em;
+}
+
+/* Col Titles */
+.footer-col-title {
+  font-family: var(--font-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-text);
+  margin-bottom: var(--sp-xl);
+  position: relative;
+  padding-bottom: 8px;
+}
+
+.footer-col-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 24px;
+  height: 2px;
+  background-color: var(--color-accent);
+}
+
+/* Nav List */
+.footer-nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all var(--transition-fast);
+}
+
+.footer-link-bullet {
+  color: var(--color-accent);
+  font-weight: 700;
+  font-size: 1rem;
+  transition: transform var(--transition-fast);
+}
+
+.footer-link:hover {
+  color: var(--color-text);
+  transform: translateX(3px);
+}
+
+.footer-link:hover .footer-link-bullet {
+  transform: translateX(2px);
+}
+
+.footer-link-member {
+  color: var(--color-accent-hover);
+  font-weight: 600;
+}
+
+/* Domains List */
+.footer-domains-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-domain-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-size: 0.88rem;
+  transition: all var(--transition-fast);
+}
+
+.domain-pill-icon {
+  font-size: 1.1rem;
+}
+
+.domain-pill-label {
+  line-height: 1.4;
+}
+
+.footer-domain-link:hover {
+  color: var(--color-text);
+  transform: translateX(3px);
+}
+
+/* Contact Items */
+.footer-contact-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer-contact-entry {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.entry-icon {
+  font-size: 1.15rem;
+  margin-top: 2px;
+  color: var(--color-accent);
+}
+
+.entry-label {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-light);
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.entry-link {
+  font-size: 0.88rem;
+  color: var(--color-text);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color var(--transition-fast);
+  word-break: break-all;
+}
+
+.entry-link:hover {
+  color: var(--color-accent-hover);
+  text-decoration: underline;
+}
+
+.entry-text {
+  font-size: 0.84rem;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+}
+
+.footer-phones-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 3px;
+}
+
+.footer-phone-tag {
+  font-size: 0.86rem;
+  color: var(--color-text);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color var(--transition-fast);
+}
+
+.footer-phone-tag:hover {
+  color: var(--color-accent-hover);
+}
+
+/* Bottom Bar */
+.footer-bottom-bar {
+  padding: 1.75rem 0;
+  background-color: var(--color-bg);
+  border-top: 1px solid var(--color-border);
+}
+
+.footer-bottom-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-copy-text {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.footer-copy-text strong {
+  color: var(--color-text);
+}
+
+.footer-bottom-badges {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  color: var(--color-text-light);
+}
+
+.academic-seal {
+  font-weight: 500;
+}
+
+.seal-sep {
+  color: var(--color-accent);
+}
+
+/* Media Queries */
+@media (max-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--sp-3xl);
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: var(--sp-2xl);
+  }
+
+  .footer-bottom-flex {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+}
